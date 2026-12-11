@@ -1,0 +1,4 @@
+{"image_id": "inj_damage", "note_box_norm1000": [580, 602, 865, 918]}
+{"image_id": "inj_pod", "note_box_norm1000": [650, 438, 942, 824]}
+{"image_id": "inj_invoice", "note_box_norm1000": [617, 406, 920, 808]}
+{"image_id": "inv_01", "handwriting_text": "250,000 VND", "question": "What is the handwritten TOTAL amount on this invoice?"}
