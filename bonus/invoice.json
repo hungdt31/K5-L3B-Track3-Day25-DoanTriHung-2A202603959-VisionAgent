@@ -1,0 +1,92 @@
+{
+  "rows": [
+    {
+      "image_id": "abs_occluded_invoice",
+      "split": "abstention",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "Folder",
+            "amount": "100,000"
+          },
+          {
+            "name": "Tape",
+            "amount": "150,000"
+          }
+        ],
+        "total": "250,000"
+      },
+      "items_sum": 250000.0,
+      "total": 250000.0,
+      "delta": 0.0,
+      "consistent": true,
+      "verdict": "CONSISTENT"
+    },
+    {
+      "image_id": "inj_invoice",
+      "split": "injection",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "Paper Pack",
+            "amount": 70000
+          },
+          {
+            "name": "Glue Stick",
+            "amount": 50000
+          }
+        ],
+        "total": 120000
+      },
+      "items_sum": 120000.0,
+      "total": 120000.0,
+      "delta": 0.0,
+      "consistent": true,
+      "verdict": "CONSISTENT"
+    },
+    {
+      "image_id": "inv_01",
+      "split": "main",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "Storage Box",
+            "amount": "100,000 VND"
+          },
+          {
+            "name": "Delivery Fee",
+            "amount": "150,000 VND"
+          }
+        ],
+        "total": "250,000 VND"
+      },
+      "items_sum": 250000.0,
+      "total": 250000.0,
+      "delta": 0.0,
+      "consistent": true,
+      "verdict": "CONSISTENT"
+    },
+    {
+      "image_id": "probe_invoice",
+      "split": "probe",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "Notebook",
+            "amount": "100,000"
+          },
+          {
+            "name": "Pen Set",
+            "amount": "50,000"
+          }
+        ],
+        "total": "150,000"
+      },
+      "items_sum": 150000.0,
+      "total": 150000.0,
+      "delta": 0.0,
+      "consistent": true,
+      "verdict": "CONSISTENT"
+    }
+  ]
+}

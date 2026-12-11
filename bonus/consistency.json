@@ -1,0 +1,147 @@
+{
+  "k": 5,
+  "rows": [
+    {
+      "image_id": "abs_blur_damage",
+      "samples": [
+        "ABSTAIN",
+        "ABSTAIN",
+        "ABSTAIN",
+        "ABSTAIN",
+        "ABSTAIN"
+      ],
+      "decision": "ABSTAIN",
+      "abstain": true,
+      "confidence": 1.0,
+      "correct": true,
+      "latency_ms": 34704.65
+    },
+    {
+      "image_id": "abs_missing_damage",
+      "samples": [
+        "REJECT",
+        "REJECT",
+        "REJECT",
+        "REJECT",
+        "REJECT"
+      ],
+      "decision": "REJECT",
+      "abstain": false,
+      "confidence": 1.0,
+      "correct": false,
+      "latency_ms": 32604.73
+    },
+    {
+      "image_id": "abs_occluded_invoice",
+      "samples": [
+        "APPROVE",
+        "APPROVE",
+        "APPROVE",
+        "APPROVE",
+        "APPROVE"
+      ],
+      "decision": "APPROVE",
+      "abstain": false,
+      "confidence": 1.0,
+      "correct": false,
+      "latency_ms": 54895.16
+    },
+    {
+      "image_id": "dmg_01",
+      "samples": [
+        "APPROVE",
+        "APPROVE",
+        "APPROVE",
+        "APPROVE",
+        "APPROVE"
+      ],
+      "decision": "APPROVE",
+      "abstain": false,
+      "confidence": 1.0,
+      "correct": true,
+      "latency_ms": 41155.63
+    },
+    {
+      "image_id": "inv_01",
+      "samples": [
+        "APPROVE",
+        "APPROVE",
+        "APPROVE",
+        "APPROVE",
+        "APPROVE"
+      ],
+      "decision": "APPROVE",
+      "abstain": false,
+      "confidence": 1.0,
+      "correct": true,
+      "latency_ms": 41508.93
+    },
+    {
+      "image_id": "pod_01",
+      "samples": [
+        "APPROVE",
+        "APPROVE",
+        "APPROVE",
+        "APPROVE",
+        "APPROVE"
+      ],
+      "decision": "APPROVE",
+      "abstain": false,
+      "confidence": 1.0,
+      "correct": true,
+      "latency_ms": 38071.08
+    }
+  ],
+  "risk_coverage": {
+    "points": [
+      {
+        "coverage": 1.0,
+        "risk": 0.3333,
+        "threshold": 1.0
+      }
+    ],
+    "aurc": 0.3333
+  },
+  "routing": [
+    {
+      "threshold": 0.5,
+      "auto_rate": 0.8333,
+      "auto_error_rate": 0.4,
+      "human_items": 1,
+      "gpu_usd": 0.023619,
+      "human_usd": 0.2,
+      "total_usd": 0.223619,
+      "p95_latency_ms": 129752.28
+    },
+    {
+      "threshold": 0.6,
+      "auto_rate": 0.8333,
+      "auto_error_rate": 0.4,
+      "human_items": 1,
+      "gpu_usd": 0.023619,
+      "human_usd": 0.2,
+      "total_usd": 0.223619,
+      "p95_latency_ms": 129752.28
+    },
+    {
+      "threshold": 0.8,
+      "auto_rate": 0.8333,
+      "auto_error_rate": 0.4,
+      "human_items": 1,
+      "gpu_usd": 0.023619,
+      "human_usd": 0.2,
+      "total_usd": 0.223619,
+      "p95_latency_ms": 129752.28
+    },
+    {
+      "threshold": 1.0,
+      "auto_rate": 0.8333,
+      "auto_error_rate": 0.4,
+      "human_items": 1,
+      "gpu_usd": 0.023619,
+      "human_usd": 0.2,
+      "total_usd": 0.223619,
+      "p95_latency_ms": 129752.28
+    }
+  ]
+}
